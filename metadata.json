@@ -1,0 +1,6 @@
+{
+  "name": "أرباحي",
+  "description": "قسم الألعاب والمكافآت في تطبيق أرباحي مع المحفظة الداخلية والمسابقات ولوحة تحكم الإدارة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

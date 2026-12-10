@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">أرباحي</string>
+    <string name="gaming_section_title">قسم الألعاب والمكافآت</string>
+    <string name="wallet_section_title">المحفظة والتحويلات</string>
+    <string name="competitions_section_title">المسابقات والتحديات</string>
+    <string name="admin_section_title">لوحة تحكم الإدارة</string>
+    <string name="free_play_guarantee">ألعاب مجانية 100% بدون إيداع أو رهانات مالية</string>
+    <string name="ad_network_name">شبكة الإعلانات المعتمدة (AdMob Mediation)</string>
+</resources>
